@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TokenLedger — RTK Savings Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>TokenLedger</h1>
+    <p class="sub">RTK token-savings dashboard</p>
+    <label class="toggle">
+      <span>Live</span>
+      <input type="checkbox" id="demoToggle" />
+      <span>Demo</span>
+    </label>
+  </header>
+
+  <main>
+    <section class="panel" id="overview">
+      <h2>Savings overview</h2>
+      <div class="kpis" id="kpis"></div>
+      <canvas id="trendChart"></canvas>
+      <div class="note" id="overviewNote"></div>
+    </section>
+
+    <section class="panel" id="commands">
+      <h2>Top commands</h2>
+      <canvas id="commandsChart"></canvas>
+      <div class="note" id="commandsNote"></div>
+    </section>
+
+    <section class="panel" id="quota">
+      <h2>Quota / $ impact</h2>
+      <div class="stat-block" id="quotaBlock"></div>
+      <div class="note" id="quotaNote"></div>
+    </section>
+
+    <section class="panel" id="discover">
+      <h2>Missed savings</h2>
+      <table id="discoverTable"><tbody></tbody></table>
+      <div class="note" id="discoverNote"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

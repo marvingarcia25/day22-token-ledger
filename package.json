@@ -1,0 +1,13 @@
+{
+  "name": "day22-token-ledger",
+  "version": "1.0.0",
+  "description": "RTK token-savings dashboard",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
